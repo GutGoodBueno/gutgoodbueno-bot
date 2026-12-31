@@ -9,4 +9,6 @@ Para añadir una actividad: subir el cartel a `carteles/` (900 px de ancho, nomb
 
 Caché: raw.githubusercontent tarda unos 5 min en servir lo nuevo, y el cargador cambia su `?v=` cada 10 min. Cualquier cambio está en la web en 15 min como máximo.
 
+Pausa: `CERRADO = true` en `ggb-web.js` oculta los dos bloques. Para reabrir en marzo de 2027, ponerlo en `false`.
+
 Si el bloque se ve estrecho (menos de 700 px), las tarjetas pasan a carrusel con flechas.

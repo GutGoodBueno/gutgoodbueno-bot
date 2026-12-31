@@ -5,6 +5,9 @@
   if (window.__ggbWeb) return;
   window.__ggbWeb = true;
 
+  // PAUSA: con true, la agenda y las tarjetas no se muestran. Poner false al reabrir (marzo de 2027).
+  var CERRADO = true;
+
   var RAW = 'https://raw.githubusercontent.com/GutGoodBueno/gutgoodbueno-bot/main/web/';
   var WA = 'https://wa.me/34659947793?text=';
   var MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
@@ -176,6 +179,7 @@
   }
 
   function init() {
+    if (CERRADO) return;
     addCss();
     var a = document.getElementById('ggb-proximas');
     if (a) proximas(a);
