@@ -1,8 +1,10 @@
 name: Serie 88 municipios de Canarias
 
 on:
-  schedule:
-    - cron: "0 18 * * *"   # 18:00 UTC (18:00 en Canarias en invierno, 19:00 en verano)
+  # EN PAUSA desde el 31-12-2026 (negocio cerrado hasta marzo de 2027).
+  # Para reactivar, quita la almohadilla de las dos lineas siguientes.
+  # schedule:
+  #  - cron: "0 18 * * *"   # 18:00 UTC (18:00 en Canarias en invierno, 19:00 en verano)
   workflow_dispatch:
 
 permissions:

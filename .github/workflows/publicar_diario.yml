@@ -1,8 +1,10 @@
 name: Publicación diaria en Instagram
 
 on:
-  schedule:
-    - cron: "0 18 * * *"
+  # EN PAUSA desde el 31-12-2026 (negocio cerrado hasta marzo de 2027).
+  # Para reactivar, quita la almohadilla de las dos lineas siguientes.
+  # schedule:
+  #  - cron: "0 18 * * *"
   workflow_dispatch:
 
 jobs:
